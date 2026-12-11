@@ -1,0 +1,2 @@
+dsh web: listening on 172.19.207.62 over plain HTTP; restrict this port to a trusted proxy or network
+dsh web: http://172.19.207.62:8080/?token=[REDACTED]

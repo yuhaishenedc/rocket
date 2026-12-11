@@ -1,0 +1,6 @@
+dev-env-setup/payload/
+dev-env-setup/vendor/
+*.tar.gz
+*.tar.zst
+*.zip
+*.partial

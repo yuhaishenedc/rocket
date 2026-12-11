@@ -1,3 +1,5 @@
 *.pdf filter=lfs diff=lfs merge=lfs -text
 托马斯微积分/*.pdf -filter -diff -merge -text
 远程火箭飞行动力学与制导/*.pdf -filter -diff -merge -text
+md2word/md-to-word-drawio-ubuntu22.04-amd64.tar.gz filter=lfs diff=lfs merge=lfs -text
+md2word/md-to-word/offline/drawio-linux-amd64.tar.gz filter=lfs diff=lfs merge=lfs -text

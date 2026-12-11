@@ -1,0 +1,23 @@
+services:
+  dev:
+    image: cpp-dev:ubuntu22-20261116
+    pull_policy: never
+    init: true
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./workspace:/workspace
+  harness:
+    image: cpp-dev:ubuntu22-20261116
+    pull_policy: never
+    init: true
+    ports:
+      - "8080:8080"
+    environment:
+      DSH_HOME: /home/dev/harness-state
+    volumes:
+      - ./workspace:/workspace
+      - harness-state:/home/dev/harness-state
+    command: ["bash", "/home/dev/.local/share/cpp-dev/scripts/start-harness.sh", "/workspace"]
+volumes:
+  harness-state:

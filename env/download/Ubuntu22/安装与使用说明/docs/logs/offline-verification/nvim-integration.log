@@ -1,0 +1,2 @@
+PASS: gitsigns detects modified lines
+PASS: Neovim clangd attach, definition, references, completion response, rename edits, formatting response, live diagnostics, GDB config, F5 and C++ parser

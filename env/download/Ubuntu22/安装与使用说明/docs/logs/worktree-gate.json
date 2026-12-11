@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "base": "33323f3422ae1c051053751ce62657a366c6a35d",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "worktree": "/tmp/worktree-acceptance.9ErtBe-agent-runs/verify-1794652928/implementer",
+  "human_approval": "PENDING",
+  "merge_performed": false
+}

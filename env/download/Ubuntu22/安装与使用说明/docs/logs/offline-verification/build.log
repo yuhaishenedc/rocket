@@ -1,0 +1,6 @@
+[1/6] Building CXX object CMakeFiles/math_demo.dir/src/math.cpp.o
+[2/6] Linking CXX static library libmath_demo.a
+[3/6] Building CXX object CMakeFiles/math-test.dir/tests/math_test.cpp.o
+[4/6] Linking CXX executable math-test
+[5/6] Building CXX object CMakeFiles/cpp-demo.dir/src/main.cpp.o
+[6/6] Linking CXX executable cpp-demo

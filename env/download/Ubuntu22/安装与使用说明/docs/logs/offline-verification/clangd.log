@@ -1,0 +1,20 @@
+I[10:44:03.105] Ubuntu clangd version 14.0.0-1ubuntu1.1
+I[10:44:03.105] Features: linux+grpc
+I[10:44:03.105] PID: 63634
+I[10:44:03.105] Working directory: /home/cppcheck
+I[10:44:03.105] argv[0]: clangd
+I[10:44:03.105] argv[1]: --check=/home/cppcheck/verification/cpp-demo/src/main.cpp
+I[10:44:03.105] argv[2]: --compile-commands-dir=/home/cppcheck/verification/cpp-demo/build
+I[10:44:03.105] Entering check mode (no LSP server)
+I[10:44:03.105] Testing on source file /home/cppcheck/verification/cpp-demo/src/main.cpp
+I[10:44:03.105] Loading compilation database...
+I[10:44:03.105] Loaded compilation database from /home/cppcheck/verification/cpp-demo/build/compile_commands.json
+I[10:44:03.106] Compile command from CDB is: /usr/bin/c++ --driver-mode=g++ -I/home/cppcheck/verification/cpp-demo/include -g -std=gnu++17 -o CMakeFiles/cpp-demo.dir/src/main.cpp.o -c -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.0 -- /home/cppcheck/verification/cpp-demo/src/main.cpp
+I[10:44:03.106] Parsing command...
+I[10:44:03.106] internal (cc1) args are: -cc1 -triple x86_64-pc-linux-gnu -fsyntax-only -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name main.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debug-info-kind=constructor -dwarf-version=5 -debugger-tuning=gdb -fcoverage-compilation-dir=/home/cppcheck/verification/cpp-demo/build -resource-dir /usr/lib/llvm-14/lib/clang/14.0.0 -I /home/cppcheck/verification/cpp-demo/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11 -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward -internal-isystem /usr/lib/llvm-14/lib/clang/14.0.0/include -internal-isystem /usr/local/include -internal-isystem /usr/bin/../lib/gcc/x86_64-linux-gnu/11/../../../../x86_64-linux-gnu/include -internal-externc-isystem /usr/include/x86_64-linux-gnu -internal-externc-isystem /include -internal-externc-isystem /usr/include -std=gnu++17 -fdeprecated-macro -fdebug-compilation-dir=/home/cppcheck/verification/cpp-demo/build -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -x c++ /home/cppcheck/verification/cpp-demo/src/main.cpp
+I[10:44:03.106] Building preamble...
+I[10:44:03.260] Indexing headers...
+I[10:44:03.312] Building AST...
+I[10:44:03.319] Indexing AST...
+I[10:44:03.319] Testing features at each token (may be slow in large files)
+I[10:44:03.329] All checks completed, 0 errors

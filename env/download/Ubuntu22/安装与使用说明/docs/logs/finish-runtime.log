@@ -1,0 +1,50 @@
+[nvim-treesitter/install/c]: Downloading tree-sitter-c...
+[nvim-treesitter/install/cpp]: Downloading tree-sitter-cpp...
+[nvim-treesitter/install/lua]: Downloading tree-sitter-lua...
+[nvim-treesitter/install/vim]: Downloading tree-sitter-vim...
+[nvim-treesitter/install/vimdoc]: Downloading tree-sitter-vimdoc...
+[nvim-treesitter/install/query]: Downloading tree-sitter-query...
+[nvim-treesitter/install/bash]: Downloading tree-sitter-bash...
+[nvim-treesitter/install/json]: Downloading tree-sitter-json...
+[nvim-treesitter/install/markdown]: Downloading tree-sitter-markdown...
+[nvim-treesitter/install/markdown_inline]: Downloading tree-sitter-markdown_inline...
+[nvim-treesitter/install/query]: Compiling parser
+[nvim-treesitter/install/vimdoc]: Compiling parser
+[nvim-treesitter/install/lua]: Compiling parser
+[nvim-treesitter/install/query]: Installing parser
+[nvim-treesitter/install/query]: Language installed
+[nvim-treesitter/install/lua]: Installing parser
+[nvim-treesitter/install/lua]: Language installed
+[nvim-treesitter/install/vimdoc]: Installing parser
+[nvim-treesitter/install/vimdoc]: Language installed
+[nvim-treesitter/install/markdown_inline]: Compiling parser
+[nvim-treesitter/install/c]: Compiling parser
+[nvim-treesitter/install/json]: Compiling parser
+[nvim-treesitter/install/markdown]: Compiling parser
+[nvim-treesitter/install/json]: Installing parser
+[nvim-treesitter/install/json]: Language installed
+[nvim-treesitter/install/vim]: Compiling parser
+[nvim-treesitter/install/markdown_inline]: Installing parser
+[nvim-treesitter/install/markdown_inline]: Language installed
+[nvim-treesitter/install/bash]: Compiling parser
+[nvim-treesitter/install/c]: Installing parser
+[nvim-treesitter/install/c]: Language installed
+[nvim-treesitter/install/markdown]: Installing parser
+[nvim-treesitter/install/markdown]: Language installed
+[nvim-treesitter/install/cpp]: Compiling parser
+[nvim-treesitter/install/bash]: Installing parser
+[nvim-treesitter/install/bash]: Language installed
+[nvim-treesitter/install/vim]: Installing parser
+[nvim-treesitter/install/vim]: Language installed
+[nvim-treesitter/install/cpp]: Installing parser
+[nvim-treesitter/install/cpp]: Language installed
+[nvim-treesitter]: Installed 10/10 languages5 packages have install scripts not yet covered by allowScripts:
+  @deepseek-ai/dsh-subprocess-local@0.2.2-rc.1 (postinstall: node scripts/ensure-spawn-helper.mjs)
+  @google/genai@2.21.0 (preinstall: echo 'preinstall: no-op')
+  koffi@3.1.1 (install: node ./cnoke.cjs -P . -D src/koffi --prebuild --release)
+  node-pty@1.2.0-beta.15 (install: node-gyp rebuild)
+  protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+
+Run `npm install-scripts approve <pkg>` to allow, or `npm install-scripts deny <pkg>` to deny.
+Native modules load OK
+FINISH_READY

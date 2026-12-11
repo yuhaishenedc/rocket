@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "revision": 1,
+  "endian": "little",
+  "pages": [
+    {
+      "name": "规划",
+      "revision": 1,
+      "fields": [
+        {
+          "id": "1061588498-1707391233-1236487550-3242937580",
+          "kind": "scalar",
+          "name": "test",
+          "unit": "",
+          "note": "",
+          "type": "uint8",
+          "value": "0",
+          "by": "111",
+          "at": "2026-12-09T15:56:39.385Z"
+        }
+      ],
+      "by": "111",
+      "at": "2026-12-09T15:56:39.385Z"
+    },
+    {
+      "name": "跟踪",
+      "revision": 0,
+      "fields": []
+    },
+    {
+      "name": "惯性导航",
+      "revision": 0,
+      "fields": []
+    },
+    {
+      "name": "组合导航",
+      "revision": 0,
+      "fields": []
+    },
+    {
+      "name": "综合",
+      "revision": 0,
+      "fields": []
+    }
+  ],
+  "by": "111",
+  "at": "2026-12-09T15:56:39.385Z"
+}

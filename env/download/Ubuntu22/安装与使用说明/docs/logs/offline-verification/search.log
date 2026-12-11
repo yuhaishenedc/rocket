@@ -1,0 +1,8 @@
+/home/cppcheck/verification/cpp-demo/tests/math_test.cpp:  check(checked_add(20, 22) == 42);
+/home/cppcheck/verification/cpp-demo/tests/math_test.cpp:  check(checked_add(-2, 2) == 0);
+/home/cppcheck/verification/cpp-demo/tests/math_test.cpp:  check(checked_add(0, 0) == 0);
+/home/cppcheck/verification/cpp-demo/tests/math_test.cpp:  check(checked_add(std::numeric_limits<int>::min(), 0) == std::numeric_limits<int>::min());
+/home/cppcheck/verification/cpp-demo/tests/math_test.cpp:    try { checked_add(sign > 0 ? std::numeric_limits<int>::max() : std::numeric_limits<int>::min(), sign); }
+/home/cppcheck/verification/cpp-demo/src/math.cpp:int checked_add(int a, int b) {
+/home/cppcheck/verification/cpp-demo/include/math.hpp:int checked_add(int a, int b);
+/home/cppcheck/verification/cpp-demo/src/main.cpp:  std::thread worker([&answer] { answer = checked_add(20, 22); });

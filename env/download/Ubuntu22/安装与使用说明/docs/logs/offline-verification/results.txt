@@ -1,0 +1,17 @@
+PASS nvim
+PASS git-init
+PASS git-add
+PASS git-commit
+PASS configure
+PASS build
+PASS ctest
+PASS clangd
+PASS nvim-integration
+PASS search
+PASS dap
+PASS lazygit
+PASS tmux-create
+PASS tmux-split
+PASS tmux-windows
+PASS session-layout
+MANUAL: interactive completion/jumps/diagnostics, gitsigns, Lazygit staging/commit/conflicts, debugger attach, terminal keys, SSH reconnect, Harness model calls/parallel agents/worktree agent edits.

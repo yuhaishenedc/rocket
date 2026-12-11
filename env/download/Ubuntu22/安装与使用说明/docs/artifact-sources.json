@@ -1,0 +1,44 @@
+[
+  {
+    "file": "nvim-linux-x86_64.tar.gz",
+    "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz",
+    "sha256": "474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87",
+    "bytes": 11404582
+  },
+  {
+    "file": "checksums.txt",
+    "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/checksums.txt",
+    "sha256": "31d0cecb257c64d815a022279edfb4ca9a0eb10afdd62a0e96c29e80cbdcd705",
+    "bytes": 1314
+  },
+  {
+    "file": "lazygit_0.66.3_linux_x86_64.tar.gz",
+    "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_x86_64.tar.gz",
+    "sha256": "0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b",
+    "bytes": 7337304
+  },
+  {
+    "file": "node-v24.22.3-linux-x64.tar.xz",
+    "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64.tar.xz",
+    "sha256": "4f2b175a6d53a5c617a80dba2676238a0688cef28c6da4eba35c7d844e66fcfb",
+    "bytes": 32064292
+  },
+  {
+    "file": "SHASUMS256.txt",
+    "url": "https://nodejs.org/dist/v24.22.3/SHASUMS256.txt",
+    "sha256": "06d17307d84ec057dd2783863f12cb228c9273f9424b330532e4e3699f5d47c9",
+    "bytes": 3171
+  },
+  {
+    "file": "LazyVim__starter.tar.gz",
+    "url": "https://codeload.github.com/LazyVim/starter/tar.gz/803bc181d7c0d6d5eeba9274d9be49b287294d99",
+    "sha256": "b580d0bdb1654342dcf9f24fa1d4584bb91046a06dc1b6c866cbd06719b9dc7a",
+    "bytes": 7579
+  },
+  {
+    "file": "deepseek-ai__deepseek-harness.tar.gz",
+    "url": "https://codeload.github.com/deepseek-ai/deepseek-harness/tar.gz/e8f7b93a344964de3dca1ace9e72b6e4d6de87cb",
+    "sha256": "96bbd0ac8201c9a74a1641efe53fcb20c69d11e9ef8525ef01e1fede662d0c20",
+    "bytes": 43003294
+  }
+]

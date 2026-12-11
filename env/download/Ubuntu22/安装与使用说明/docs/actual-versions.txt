@@ -1,0 +1,40 @@
+Actual binary versions, collected 2026-11-12 Asia/Shanghai
+--- nvim ---
+NVIM v0.12.6
+Build type: Release
+LuaJIT 2.1.1774638290
+--- git ---
+git version 2.43.0
+--- gdb ---
+GNU gdb (Ubuntu 15.1-1ubuntu1~24.04.1) 15.1
+Copyright (C) 2024 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+--- g++ ---
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+--- clang ---
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+--- clangd ---
+Ubuntu clangd version 18.1.3 (1ubuntu1)
+Features: linux+grpc
+Platform: x86_64-pc-linux-gnu
+--- cmake ---
+cmake version 3.28.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+--- ninja ---
+1.11.1
+--- node ---
+v24.22.3
+--- npm ---
+11.19.1
+--- lazygit ---
+commit=e0fbfd50c36e1ef88c52297ca34750e640b4f5f4, build date=2026-11-07T23:20:44Z, build source=binaryRelease, version=0.66.3, os=linux, arch=amd64, git version=2.43.0
+--- tree-sitter ---
+tree-sitter 0.27.2
+tmux 3.4
+0.2.2-rc.1
+stable

@@ -1,0 +1,10 @@
+{
+  "max_parallel": 2,
+  "task_timeout_seconds": 300,
+  "max_retries": 0,
+  "model_budget_usd": 0,
+  "model_execution_enabled": false,
+  "require_human_approval_for_write": true,
+  "require_human_approval_for_merge_push_delete": true,
+  "note": "Operational policy, not a Harness API configuration. Billing enforcement and live task supervisor are not implemented; keep model execution disabled until configured."
+}

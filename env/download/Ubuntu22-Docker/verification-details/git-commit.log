@@ -1,0 +1,9 @@
+[main (root-commit) bf3c8d3] acceptance fixture
+ 7 files changed, 73 insertions(+)
+ create mode 100755 .clangd
+ create mode 100755 .gitignore
+ create mode 100755 CMakeLists.txt
+ create mode 100755 include/math.hpp
+ create mode 100755 src/main.cpp
+ create mode 100755 src/math.cpp
+ create mode 100755 tests/math_test.cpp
